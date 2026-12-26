@@ -1,0 +1,190 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── RENOVARE — Luxury Indian White Theme ─────────────────────────── */
+@layer base {
+  :root {
+    /* Warm ivory white background — like handmade Indian paper */
+    --background: 40 30% 97%;
+    --foreground: 0 0% 6%;
+
+    /* Pure white cards */
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 6%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 6%;
+
+    /* Deep crimson — the colour of sindoor, bindi, celebration */
+    --primary: 352 79% 36%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Warm cream secondary */
+    --secondary: 40 40% 93%;
+    --secondary-foreground: 0 0% 8%;
+
+    /* Warm muted */
+    --muted: 40 25% 91%;
+    --muted-foreground: 0 0% 42%;
+
+    /* Antique gold accent */
+    --accent: 43 65% 52%;
+    --accent-foreground: 0 0% 6%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Warm golden border — hand-drawn Indian art lines */
+    --border: 40 30% 84%;
+    --input: 40 25% 91%;
+    --ring: 352 79% 36%;
+    --radius: 0.5rem;
+  }
+}
+
+/* ─── Base Styles ────────────────────────────────────────────────────── */
+@layer base {
+  * {
+    @apply border-border;
+    box-sizing: border-box;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'DM Sans', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ─── RENOVARE Brand Utilities ──────────────────────────────────────── */
+@layer utilities {
+
+  /* Gold — antique, not neon */
+  .text-gold {
+    color: #B8860B;
+  }
+
+  .bg-gold {
+    background-color: #B8860B;
+  }
+
+  .bg-gold-light {
+    background-color: #F5E6B0;
+  }
+
+  .border-gold {
+    border-color: #B8860B;
+  }
+
+  .text-gold-dark {
+    color: #8B6D0A;
+  }
+
+  .ring-gold {
+    --tw-ring-color: #B8860B;
+  }
+
+  /* Eco green (keep for sustainability elements) */
+  .text-renovare-green {
+    color: #15803D;
+  }
+
+  .bg-renovare-green {
+    background-color: #166534;
+  }
+
+  /* Legacy brand aliases */
+  .text-renovare-gold {
+    color: #B8860B;
+  }
+
+  .bg-renovare-gold {
+    background-color: #B8860B;
+  }
+
+  .hover\:bg-renovare-red-hover:hover {
+    background-color: #991B2E;
+  }
+
+  /* Scrollbar */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* ─── Luxury Indian Pattern Utilities ──────────────────────────────── */
+
+/* Subtle dot-grid pattern — like traditional Indian block print */
+.indian-dots {
+  background-image:
+    radial-gradient(circle, #B8860B22 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Thin gold divider with ornate centre */
+.gold-divider {
+  position: relative;
+  text-align: center;
+}
+
+.gold-divider::before,
+.gold-divider::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 40%;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #B8860B, transparent);
+}
+
+.gold-divider::before {
+  left: 0;
+}
+
+.gold-divider::after {
+  right: 0;
+}
+
+/* Cormorant Garamond for display text */
+.font-display {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.font-heading {
+  font-family: 'Playfair Display', serif;
+}
+
+.font-body {
+  font-family: 'DM Sans', sans-serif;
+}
+
+.font-accent {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+/* Gold gradient text */
+.text-gradient-gold {
+  background: linear-gradient(135deg, #C9A84C 0%, #F5D680 50%, #B8860B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
